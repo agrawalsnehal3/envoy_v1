@@ -1,4 +1,4 @@
-FROM debian:trixie-slim@sha256:b6e2a152f22a40ff69d92cb397223c906017e1391a73c952b588e51af8883bf8 as debian-base
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 as debian-base
 
 
 FROM envoyproxy/envoy:distroless-dev as distroless-dev
